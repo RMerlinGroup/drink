@@ -271,11 +271,12 @@ const DrinksPage = () => {
 
       {/* Dialog */}
       <Dialog open={showDialog} onOpenChange={setShowDialog}>
-        <DialogContent className="max-w-2xl max-h-[90vh] overflow-y-auto" data-testid="drink-dialog">
+        <DialogContent className="max-w-2xl max-h-[90vh] overflow-y-auto" data-testid="drink-dialog" aria-describedby="drink-form-description">
           <DialogHeader>
             <DialogTitle data-testid="dialog-title">
               {editingDrink ? 'Editar Drink' : 'Novo Drink'}
             </DialogTitle>
+            <p id="drink-form-description" className="sr-only">Formulário para cadastro e edição de drinks com ingredientes</p>
           </DialogHeader>
           
           <form onSubmit={handleSubmit} className="space-y-4">
