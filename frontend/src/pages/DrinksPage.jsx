@@ -319,7 +319,7 @@ const DrinksPage = () => {
                   <SelectTrigger className="flex-1" data-testid="ingredient-select">
                     <SelectValue placeholder="Selecione um item" />
                   </SelectTrigger>
-                  <SelectContent>
+                  <SelectContent className="z-[100]">
                     {drinkItems.map((item) => (
                       <SelectItem key={item.id} value={item.id} data-testid={`ingredient-option-${item.id}`}>
                         {item.name} ({item.is_ml ? 'ml' : 'descritivo'})
