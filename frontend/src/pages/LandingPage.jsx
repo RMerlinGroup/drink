@@ -115,9 +115,10 @@ const LandingPage = () => {
 
       {/* Auth Dialog */}
       <Dialog open={showAuth} onOpenChange={setShowAuth}>
-        <DialogContent className="sm:max-w-md" data-testid="auth-dialog">
+        <DialogContent className="sm:max-w-md" data-testid="auth-dialog" aria-describedby="auth-description">
           <DialogHeader>
             <DialogTitle className="text-2xl font-bold text-center">Bem-vindo!</DialogTitle>
+            <p id="auth-description" className="sr-only">Faça login ou cadastre-se para acessar o sistema</p>
           </DialogHeader>
           
           <Tabs defaultValue="login" className="w-full">
