@@ -198,11 +198,12 @@ const DrinkItemsPage = () => {
 
       {/* Dialog */}
       <Dialog open={showDialog} onOpenChange={setShowDialog}>
-        <DialogContent data-testid="item-dialog">
+        <DialogContent data-testid="item-dialog" aria-describedby="item-form-description">
           <DialogHeader>
             <DialogTitle data-testid="dialog-title">
               {editingItem ? 'Editar Item' : 'Novo Item'}
             </DialogTitle>
+            <p id="item-form-description" className="sr-only">Formulário para cadastro e edição de itens do drink</p>
           </DialogHeader>
           
           <form onSubmit={handleSubmit} className="space-y-4">
